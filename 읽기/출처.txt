@@ -1,0 +1,2 @@
+글자 인식 모델: korean_PP-OCRv5_rec_mobile.onnx (PaddleOCR PP-OCRv5, Apache License 2.0, ONNX 변환본은 RapidOCR v3.10.0)
+실행 엔진: onnxruntime-web 1.31.1 (Microsoft, MIT License)

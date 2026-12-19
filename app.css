@@ -1,0 +1,88 @@
+:root{font-family:'IBM Plex Sans KR',sans-serif;color:#17131F;background:#F1EFF5;font-synthesis:none}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font-family:inherit;font-size:16px;color:inherit}button,a,label{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:#4A2878}a:hover{color:#2E1650}:focus-visible{outline:3px solid #4A2878;outline-offset:2px}h1,h2,p{margin:0}h1{font-family:'Noto Serif KR',serif;font-weight:900;font-size:28px;line-height:1.3}h2{font-size:18px;font-weight:600}p{line-height:1.5}small,.muted{color:#5E5868}small{font-size:14px}ul,ol{list-style:none;margin:0;padding:0}#app{max-width:560px;min-height:100dvh;margin:auto;background:#fff;position:relative}.shell{height:100dvh;display:flex;flex-direction:column}.top{height:72px;flex:none;display:flex;flex-direction:column;justify-content:flex-end}.top-row{display:flex;align-items:center;gap:4px;padding:0 8px;color:#5E5868;font-weight:500}.back{width:48px;height:48px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#17131F}.track{height:4px;margin:4px 24px 0;background:#E6E3EC;border-radius:2px}.track i{display:block;height:100%;background:#4A2878;border-radius:2px}main{display:flex;flex-direction:column;gap:24px;padding:24px 24px 32px;overflow-y:auto;flex:1}.main{padding:64px 24px 40px;gap:32px}.main h1{font-size:36px;line-height:1.25;letter-spacing:-.02em}.intro{display:flex;flex-direction:column;gap:8px}.intro p{color:#5E5868}footer{flex:none;padding:16px 24px 32px;border-top:1px solid #E6E3EC;display:flex;flex-direction:column;gap:12px;background:#fff}.primary,.secondary{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:12px;font-size:18px;font-weight:600;text-decoration:none;border:0;padding:8px 16px}.primary{background:#4A2878;color:white}.primary:hover{color:#fff;background:#3b2060}.secondary{border:1px solid #CFCAD8;background:#fff}.field{display:flex;flex-direction:column;gap:8px;font-weight:600}.field small{font-weight:400;line-height:1.5}input[type=text],input[type=password],input[type=search],input[type=date],textarea{width:100%;height:52px;padding:0 16px;border:1px solid #CFCAD8;border-radius:10px;background:#fff;font-weight:400}textarea{height:auto;min-height:120px;padding:12px 16px;line-height:1.6;resize:vertical}.divider{border-top:1px solid #E6E3EC}.toggle{width:100%;min-height:56px;display:flex;align-items:center;gap:12px;padding:8px 0;border:0;background:transparent;text-align:left}.toggle>span:first-child{flex:1}.chevron{flex:none}.panel{padding-bottom:16px}.row{display:flex;align-items:center;gap:12px;min-height:56px;border-bottom:1px solid #E6E3EC}.grow{flex:1;min-width:0}.stack{display:flex;flex-direction:column;gap:4px}.icon{width:48px;height:48px;flex:none;border:0;background:transparent;color:#5E5868;display:flex;align-items:center;justify-content:center}.tabs{display:flex;padding:4px;gap:4px;background:#F1EFF5;border-radius:12px}.tabs button{flex:1;min-height:44px;border:0;border-radius:9px;background:transparent;font-weight:500}.tabs [aria-selected=true],.tabs [aria-pressed=true]{background:#fff;font-weight:600;box-shadow:0 1px 2px #17131f1f}.song-main{gap:16px}.song-open{flex:1;min-width:0;display:flex;align-items:center;gap:16px;border:0;background:transparent;text-align:left;padding:12px 0}.song-open img{width:64px;height:40px;object-fit:cover;object-position:top;border:1px solid #E6E3EC;border-radius:6px}.round{width:48px;height:48px;flex:none;border:1px solid #CFCAD8;border-radius:50%;background:#fff;font-size:24px}.round[aria-pressed=true]{background:#4A2878;color:#fff;border-color:#4A2878}.badge{width:28px;height:28px;border-radius:50%;background:#17131F;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;flex:none}.upload{position:relative;cursor:pointer}.upload input{position:absolute;width:1px;height:1px;opacity:0}.upload:focus-within{outline:3px solid #4A2878;outline-offset:2px}.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:128px;padding:16px;border:1.5px dashed #A9A2B6;border-radius:12px}.media-preview,.history-preview{width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.warning{color:#8A4B00;font-size:14px}.error{color:#B3261E;font-size:14px}.previews{display:flex;gap:8px;overflow-x:auto;margin:0 -24px;padding:0 24px}.previews img{width:160px;height:90px;border-radius:6px;flex:none;box-shadow:0 0 0 1px #E6E3EC}.count{display:flex;align-items:baseline;gap:8px}.count strong{font-family:'Noto Serif KR',serif;font-weight:900;font-size:48px;line-height:1}.notice-preview{width:100%;border-radius:8px;box-shadow:0 0 0 1px #E6E3EC}progress{width:100%;height:6px;accent-color:#4A2878}button:disabled{cursor:wait;opacity:.65}#status:not(:empty){position:fixed;bottom:120px;left:50%;transform:translateX(-50%);width:calc(100% - 48px);max-width:512px;background:#17131F;color:#fff;padding:14px 16px;border-radius:10px;z-index:5}dialog{position:fixed;top:auto;bottom:0;max-width:560px;width:100%;max-height:90dvh;margin:0 auto;padding:24px;border:0;border-radius:16px 16px 0 0;color:#17131F}dialog::backdrop{background:#17131f73}dialog img{width:100%;border:1px solid #E6E3EC;border-radius:8px}dialog .content{display:flex;flex-direction:column;gap:16px}.actions{display:flex;gap:8px}.actions>*{flex:1}
+main>*{flex:none}
+.passage-heading{display:flex;align-items:center;gap:8px}.media-actions .secondary{padding:8px;font-size:16px}.badge,.warning,.error{font-size:16px}small.warning,small.error{font-size:14px}
+
+.label{font-weight:600}.select{position:relative}.select select{width:100%;height:52px;padding:0 40px 0 16px;border:1px solid #CFCAD8;border-radius:10px;background:#fff;font-weight:400;appearance:none;-webkit-appearance:none;cursor:pointer}.select select:disabled{color:#A9A2B6;background:#F7F6FA;cursor:default}.select .chevron{position:absolute;right:12px;top:16px;pointer-events:none;color:#5E5868}.verse-row{display:flex;align-items:center;gap:8px}.verse-row .select{flex:1;min-width:0}.verse-row .select select{padding:0 30px 0 12px}.verse-row .select .chevron{right:8px}
+
+.media-preview{width:64px;height:36px}
+.ppt-warning{padding:8px 0 12px 28px;line-height:1.5}
+
+/* 움직임 목록
+자료 준비 뒤 첫 화면 → 페이드 · 0.2초 · render
+시작·다음·지난 PPT 열기 → 푸시 · 0.3초 · render / push-in, push-out
+뒤로 화살표·고치기·브라우저 뒤로 → 반대 푸시 · 0.25초 · render / push-in, push-out
+고정 단계 표시·아래 버튼 등장과 퇴장 → 페이드 · 0.2초 · render / bar-out
+위 단계 진행 막대 → 길이 scaleX · 0.3초 · render / .track i
+본문·설교 중과 뒤 구절 → 높이 접기·펼치기 · 0.2초 · animateRows / fold
+개역개정으로 넣기 → 높이 접기·펼치기 · 0.2초 · animateRows / fold
+펼침 화살표 → 회전 · 0.2초 · .toggle / animateRows (이미 있음)
+고른 곡·지난 콘티 넣기·악보 올리기 → 높이 펼치기와 페이드, 8px 내려오기 · 0.2초 · animateRows / fold
+본문·설교 중과 뒤 파일·구절·찬양 추가 → 높이 펼치기와 페이드, 8px 내려오기 · 0.2초 · animateRows / fold
+고른 곡·본문·설교 자료 빼기 → 접으며 페이드 · 0.2초 · animateRows / fold
+고른 곡·본문·설교 자료 위로 → FLIP · 0.2초 · animateRows
+악보 있는 곡 ↔ 지난 콘티 → 제자리 페이드 · 0.15초 · render
+곡 미리보기·자료 찬양 시트와 배경 → 슬라이드 업과 페이드 · 0.3초 · dialog[open]
+닫기·Esc·곡 선택·악보 올리기 → 슬라이드 다운과 페이드 · 0.2초 · closeSheet
+알림·업로드 결과 → 슬라이드 업과 퇴장 페이드 · 0.2초 · say
+만드는 중 → 페이드 · 0.2초 · make
+다시 내려받기 → 페이드 · 0.2초 · make
+확인 그림 네 장 → 페이드 · 0.2초 · render
+광고 미리보기 교체 → 페이드 · 0.2초 · noticePreview
+늦게 뜨는 곡·자료 썸네일 → 페이드 · 0.15초 · showThumb
+다른 날짜 칸 → 높이 펼치기와 페이드, 8px 이동 · 0.2초 · render / fold
+날짜·본문 선택 결과와 파일 오류 → 페이드 · 0.2초 · render
+버튼·링크·줄 버튼·파일 선택 → 누름 0.97배 · 0.1초 · :active (이미 있음)
+곡 찾기 결과 두 곳 → 없음 · 0초 · refreshSongs / openMediaSong (뺌: 입력할 때마다 바뀜)
+만드는 장수·기본 progress 값 → 없음 · 0초 · make (뺌: 매 장마다 갱신되는 실시간 수치)
+단계 이동 미지원 환경 → 없음 · 0초 · render (뺌: View Transitions API 없음)
+접기·펼치기와 줄 추가·삭제에만 grid-template-rows 0fr ↔ 1fr 예외를 쓴다.
+*/
+button,a,.upload{transition:transform .1s ease-out}
+button:active,a:active,.upload:active{transform:scale(.97)}
+.toggle[aria-expanded=true]>.chevron{transform:rotate(180deg)}
+.track i{transform-origin:left}
+#status{pointer-events:none}
+#previews{min-height:90px}
+.fold{display:grid;grid-template-rows:1fr}
+.fold>div{min-height:0;overflow:hidden}
+/* 첫 자료가 빈 목록 안내 한 줄을 대체할 때 아래 버튼이 위로 튀지 않게 한다. */
+[data-drop]>ol:has(>.fold:only-child){min-height:1.5em}
+/* 날짜 칸 앞의 stack 간격도 칸과 함께 펼친다. */
+.main .stack>.fold{margin-top:-4px}
+.fold #other-date{display:block;margin-top:4px}
+
+:root[data-push]{view-transition-name:none;--from:100%;--to:-30%;--time:.3s}
+:root[data-push=back]{--from:-30%;--to:100%;--time:.25s}
+[data-push] main{view-transition-name:page}
+[data-home] .top{view-transition-name:top-bar}
+[data-home] footer{view-transition-name:bottom-bar}
+::view-transition{pointer-events:none}
+::view-transition-group(top-bar),::view-transition-group(bottom-bar){animation:none;z-index:1}
+::view-transition-old(top-bar),::view-transition-old(bottom-bar){animation:bar-out .2s ease-out both}
+@keyframes bar-out{to{opacity:0}}
+::view-transition-group(page){animation:none;overflow:clip}
+::view-transition-image-pair(page){animation:none;isolation:isolate}
+::view-transition-old(page),::view-transition-new(page){
+  mix-blend-mode:normal;background:#fff;object-position:top left;object-fit:none;
+  animation:push-in var(--time) ease-out both
+}
+::view-transition-old(page){animation-name:push-out;top:var(--offset);z-index:0}
+::view-transition-new(page){z-index:1}
+:root[data-push=back]::view-transition-old(page){z-index:1}
+:root[data-push=back]::view-transition-new(page){z-index:0}
+@keyframes push-in{from{transform:translateX(var(--from))}}
+@keyframes push-out{to{transform:translateX(var(--to))}}
+
+dialog[open]{animation:sheet-up .3s ease-out}
+dialog[open]::backdrop{animation:shade-in .3s ease-out}
+dialog.closing{animation:sheet-down .2s ease-in both}
+dialog.closing::backdrop{animation:shade-out .2s ease-in both}
+@keyframes sheet-up{from{transform:translateY(100%)}}
+@keyframes sheet-down{from{transform:var(--sheet-start)}to{transform:translateY(100%)}}
+@keyframes shade-in{from{opacity:0}}
+@keyframes shade-out{from{opacity:var(--shade-start)}to{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after,dialog::backdrop{transition:none!important;animation:none!important}
+  ::view-transition,::view-transition-group(*),::view-transition-image-pair(*),
+  ::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}
+}
